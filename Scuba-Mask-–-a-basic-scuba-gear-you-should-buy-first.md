@@ -19,7 +19,7 @@ These types of masks come along with an added viewing pane to the either side. I
 ### 4. Mask with dark-colored or black skirts: 
 Though clear or white silicon masks are more popular among the professional divers, the more classic scuba masks with black skirts are also quite popular among the underwater videographers or photographers because a dark skirt can act like a dark sheet just like the traditional photographers used to keep lights stray away from entering. Thus an image-quality will appear more clear and brighter. 
 
-
+![](https://3rmz4a4cjfd43wnsdg3u9am5-wpengine.netdna-ssl.com/wp-content/uploads/2016/06/Por-qu%C3%A9-el-buceo-en-Canc%C3%BAn-es-conocido-mundialmente-840x467.jpg)
 ### 5. Angled-lens masks: 
 This underwater mask allows better peripheral and downward vision. Better downward vision also provides better assistance when walking on your fins or while climbing a ladder. 
 
