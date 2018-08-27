@@ -3,7 +3,7 @@
 <ol style="text-align: justify;">
 <li><strong> Try to always to sit straight</strong></li>
 </ol>
-<p style="text-align: justify;">When you are doing constant work in front of the computer, the best thing is that you should sit straight. This will keep your backbone straight and you will not feel the pain and tiredness any more. May be you have been told to sit straight in the workplace, but you are never told the reason behind it. Almost all the doctors suggest sitting straight while working and use of the <a href="https://www.yourbestpicks.com/best-ergonomic-mouse/">best ergonomic mouse</a> in hand. This will also reduce the pain that cause in the hand by constant movement of the fingers.</p>
+<p style="text-align: justify;">When you are doing constant work in front of the computer, the best thing is that you should sit straight. This will keep your backbone straight and you will not feel the pain and tiredness any more. May be you have been told to sit straight in the workplace, but you are never told the reason behind it. Almost all the doctors suggest sitting straight while working and use of the best ergonomic mouse in hand. This will also reduce the pain that cause in the hand by constant movement of the fingers.</p>
 <ol style="text-align: justify;" start="2">
 <li><strong> Walk around at breaks</strong></li>
 </ol>
